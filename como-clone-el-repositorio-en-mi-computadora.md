@@ -53,8 +53,31 @@
 
 ![ y al final poner el comando git push el cual nos abrira una ventana nueva, en la que introduciremos nuestro usuario y contraseña del github 
 
+
 ![image](https://user-images.githubusercontent.com/101531510/185252022-6d2de4b8-698e-4c9e-8b0f-c3deb5168ca1.png)
 
+
+![ ahora volvemos a github y veremos que se crearon nuevas carpetas 
+
+
+![image](https://user-images.githubusercontent.com/101531510/185252530-7252de53-e305-4ab3-89d1-02e30fb4cef9.png)
+
+
+![ ahora nos dirigimos a la carpeta "src"
+
+
+![image](https://user-images.githubusercontent.com/101531510/185252629-50a2ad3b-4e54-4fd3-8cee-60f6ecf2c7db.png)
+
+
+![ luego abrimos el archivo "Main.java"
+
+![image](https://user-images.githubusercontent.com/101531510/185252778-978ac427-6722-43a8-b7cb-0945f875d961.png)
+
+
+![ y observaremos que en ella esta el comando que hicimos en el inteij anteriormente
+
+
+![image](https://user-images.githubusercontent.com/101531510/185252805-38dce037-6d55-473e-a702-a9c1b910a6d6.png)
 
 
 
