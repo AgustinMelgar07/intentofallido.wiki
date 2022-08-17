@@ -15,7 +15,8 @@
 
 ![cd nombre del repositorio](https://user-images.githubusercontent.com/101531510/185250200-0dc12d36-9fdd-4f32-9e7a-fb24ee8d43e8.png)
 
-![ escribir el comando cd <nombre del repositorio >
+![ escribir el comando 
+![image](https://user-images.githubusercontent.com/101531510/185250444-5e368eac-3ce8-429c-87d4-2ae3751033b5.png)
 
 
 
